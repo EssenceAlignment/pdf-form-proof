@@ -35,6 +35,10 @@ The plugin sends your file to no outside service. Claude itself reads the form
 and the page picture as part of your conversation, under your own Claude
 account's data settings.
 
+## Privacy
+
+[Privacy policy](https://github.com/EssenceAlignment/pdf-form-proof/blob/directory-skill-only/directory-plugin/PRIVACY.md)
+
 ## Limits
 
 - Fillable (AcroForm) PDFs only. Flat or scanned pages and XFA-only forms are
