@@ -1,7 +1,7 @@
 {
   "name": "pdf-form-proof",
   "displayName": "PDF Form Proof",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Fill a fillable PDF form by exact field name, then prove every value shows on the rendered page. Skill only: no server, no bundled scripts.",
   "author": {
     "name": "Compass Outlaw",
@@ -11,5 +11,12 @@
   "repository": "https://github.com/EssenceAlignment/pdf-form-proof",
   "license": "MIT",
   "privacyPolicyUrl": "https://github.com/EssenceAlignment/pdf-form-proof/blob/directory-skill-only/directory-plugin/PRIVACY.md",
-  "keywords": ["pdf", "pdf-form", "form-filling", "acroform", "verification", "nonprofit"]
+  "keywords": [
+    "pdf",
+    "pdf-form",
+    "form-filling",
+    "acroform",
+    "verification",
+    "nonprofit"
+  ]
 }

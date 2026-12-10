@@ -26,9 +26,9 @@ Attach a fillable PDF and say, for example:
 ## What it runs, sends and fetches
 
 This plugin is one written instruction file. It has no server, no hooks and no
-bundled scripts, and it downloads nothing. Claude does the work with the code
+bundled scripts, and it fetches nothing from the internet. Claude does the work with the code
 tools already in your session, so code execution must be turned on. It uses
-the Python library `pypdf` and the page renderer `pdftoppm` (from Poppler). If
+the Python library pypdf and the Poppler page renderer. If
 either one is missing, Claude says so and stops.
 
 The plugin sends your file to no outside service. Claude itself reads the form
@@ -49,7 +49,6 @@ account's data settings.
 
 ## Support and license
 
-Questions: https://github.com/EssenceAlignment/pdf-form-proof/issues
+Questions: [open an issue](https://github.com/EssenceAlignment/pdf-form-proof/issues)
 
-MIT license, copyright Eric Brakebill-Jones. Full text:
-https://github.com/EssenceAlignment/pdf-form-proof/blob/main/LICENSE
+MIT license, copyright Eric Brakebill-Jones. [Full license text](https://github.com/EssenceAlignment/pdf-form-proof/blob/main/LICENSE)

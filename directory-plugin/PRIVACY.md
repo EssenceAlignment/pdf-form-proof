@@ -1,6 +1,6 @@
 # Privacy policy: PDF Form Proof plugin for Claude
 
-Effective December 8, 2026. Publisher: Compass Outlaw.
+Effective December 8, 2026. Updated December 10, 2026. Publisher: Compass Outlaw.
 
 This policy covers the skill-only plugin in this folder. Other versions of
 PDF Form Proof have their own policies.
@@ -17,6 +17,7 @@ PDF Form Proof have their own policies.
 - **Retention:** the publisher keeps no copy. Files made in your session stay
   until you or your Claude app removes them.
 - **Usage figures:** Anthropic's directory gives publishers usage figures for
-  a plugin, such as installs and how often a skill runs.
-- **Questions:** https://github.com/EssenceAlignment/pdf-form-proof/issues.
-  Issues are public, so do not post personal data there.
+  a plugin, such as how many people added it and how often a skill runs.
+- **Questions:** open an issue in the plugin's public source repository, which
+  the directory listing links to. Issues are public, so do not post personal
+  data there.
