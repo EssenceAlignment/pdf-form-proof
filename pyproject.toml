@@ -1,6 +1,6 @@
 [project]
 name = "pdf-form-proof"
-version = "0.1.7"
+version = "0.1.8"
 description = "Fill fillable PDF forms, then prove every value is visible on the rendered page. MCP server and CLI."
 readme = "README.md"
 requires-python = ">=3.11"
@@ -19,7 +19,8 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/EssenceAlignment/pdf-form-proof"
+Homepage = "https://compass-outlaw.org/nonprofit-data/?utm_source=pypi&utm_medium=referral&utm_campaign=pdf_form_proof&utm_content=project_homepage"
+Source = "https://github.com/EssenceAlignment/pdf-form-proof"
 Issues = "https://github.com/EssenceAlignment/pdf-form-proof/issues"
 
 [project.scripts]
