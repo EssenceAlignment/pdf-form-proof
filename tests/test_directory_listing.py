@@ -12,8 +12,17 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent / "directory-plugin"
 LOCKED = {"name": "pdf-form-proof", "displayName": "PDF Form Proof",
           "author": {"name": "Compass Outlaw", "url": "https://compass-outlaw.org"}}
 
+# The README is the listing's long text. 0.2.3-0.2.5 added a promotional
+# paragraph and the directory refused them. Its bytes are pinned to the text
+# the live listing carries; change it only with a reviewed listing update.
+README_SHA256 = "29d7f1bdfc07aa893e62d732fb1c5d2633de6fe963c9d0a96efada6280c7ff57"
+
 def check():
     errs = []
+    import hashlib
+    rh = hashlib.sha256((ROOT / "README.md").read_bytes()).hexdigest()
+    if rh != README_SHA256:
+        errs.append("README.md differs from the live listing text (pinned sha256)")
     man = json.loads((ROOT / ".claude-plugin" / "plugin.json").read_text())
     for k, v in LOCKED.items():
         if man.get(k) != v:
@@ -23,7 +32,9 @@ def check():
         errs.append("plugin.json has no icon field; the directory shows a blank page icon")
     else:
         p = (ROOT / icon).resolve()
-        if ROOT.resolve() not in p.parents:
+        if p.parent != (ROOT / ".claude-plugin").resolve() or p.name not in ("icon.png", "icon.jpg"):
+            errs.append(f"icon must be .claude-plugin/icon.png (directory rule): {icon}")
+        elif ROOT.resolve() not in p.parents:
             errs.append(f"icon path leaves the plugin folder: {icon}")
         elif not p.is_file():
             errs.append(f"icon file missing: {icon}")

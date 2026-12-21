@@ -1,9 +1,9 @@
 {
   "name": "pdf-form-proof",
   "displayName": "PDF Form Proof",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "description": "Fill a fillable PDF form by exact field name, then prove every value shows on the rendered page. Skill only: no server, no bundled scripts.",
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "Compass Outlaw",
     "url": "https://compass-outlaw.org"
