@@ -7,13 +7,13 @@
   "long_description": "Inspect exact field names, fill AcroForm PDFs by name (unknown names are refused and nothing is written; the source is never modified), then render the page and OCR it to confirm each value is VISIBLE, not only stored in the file. Runs locally with no network calls. The verify tool needs poppler and tesseract installed.",
   "author": {
     "name": "Eric Brakebill-Jones",
-    "url": "https://github.com/EssenceAlignment"
+    "url": "https://compass-outlaw.org/nonprofit-data/?utm_source=claude_desktop_ext&utm_medium=referral&utm_campaign=pdf_form_proof&utm_content=author"
   },
   "repository": {
     "type": "git",
     "url": "https://github.com/EssenceAlignment/pdf-form-proof"
   },
-  "homepage": "https://github.com/EssenceAlignment/pdf-form-proof",
+  "homepage": "https://compass-outlaw.org/nonprofit-data/?utm_source=claude_desktop_ext&utm_medium=referral&utm_campaign=pdf_form_proof&utm_content=homepage",
   "support": "https://github.com/EssenceAlignment/pdf-form-proof/issues",
   "license": "MIT",
   "keywords": [

@@ -2,6 +2,8 @@
 
 Fill a fillable PDF form, then prove every value actually shows on the page.
 
+Made by [Compass Outlaw](https://compass-outlaw.org/nonprofit-data/?utm_source=github&utm_medium=referral&utm_campaign=pdf_form_proof&utm_content=readme_top), systems architecture and design for nonprofits and social-impact organizations.
+
 mcp-name: io.github.EssenceAlignment/pdf-form-proof
 
 A PDF can hold a value in its data while the page a person sees, prints, or
@@ -150,11 +152,18 @@ sees, not only the data in the file.
 
 ## Author
 
-Built by Eric Brakebill-Jones, MSW Systems Architect | Clinical Workflow and Grant Data Lineage.
-GitHub: https://github.com/EssenceAlignment
+Built by Eric Brakebill-Jones, MSW, founder of Compass Outlaw, a systems
+architecture and design firm for nonprofits and social-impact organizations.
+The same engine fills grant, intake and consent forms, carries case notes
+into funder reports, and keeps the trail.
+
+- Work with us: [compass-outlaw.org](https://compass-outlaw.org/nonprofit-data/?utm_source=github&utm_medium=referral&utm_campaign=pdf_form_proof&utm_content=readme_author)
+- GitHub: https://github.com/EssenceAlignment
 
 ## Changes
 
+- 0.1.8: links to compass-outlaw.org in the README, package and registry entries.
+  No change to the tools.
 - 0.1.7: sample PDFs are no longer stored in the repository; build them with
   `python samples/make_samples.py`. No change to the tools.
 - 0.1.1: the rendered page image is deleted the moment OCR finishes (it was

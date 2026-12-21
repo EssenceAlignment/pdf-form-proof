@@ -1,12 +1,13 @@
 {
   "name": "pdf-form-proof",
   "displayName": "PDF Form Proof",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "description": "Fill fillable PDF forms, then prove every value is visible on the rendered page (OCR vs. text layer). Refuses unknown field names; never overwrites; runs locally.",
   "author": {
-    "name": "Eric Brakebill-Jones"
+    "name": "Eric Brakebill-Jones",
+    "url": "https://compass-outlaw.org/nonprofit-data/?utm_source=claude_plugin&utm_medium=referral&utm_campaign=pdf_form_proof&utm_content=author"
   },
-  "homepage": "https://github.com/EssenceAlignment/pdf-form-proof",
+  "homepage": "https://compass-outlaw.org/nonprofit-data/?utm_source=claude_plugin&utm_medium=referral&utm_campaign=pdf_form_proof&utm_content=homepage",
   "repository": "https://github.com/EssenceAlignment/pdf-form-proof",
   "license": "MIT",
   "keywords": [
