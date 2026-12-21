@@ -2,6 +2,8 @@
 
 Fill a fillable PDF form, then prove every value actually shows on the page.
 
+Made by [Compass Outlaw](https://compass-outlaw.org/nonprofit-data/?utm_source=claude_directory&utm_medium=referral&utm_campaign=pdf_form_proof&utm_content=readme_top), systems architecture and design for nonprofits and social-impact organizations.
+
 A PDF can hold a value in its data while the page a person sees, prints, or
 uploads shows nothing, or shows it cut off. Most form filling stops at "the
 field was set." This skill keeps going: Claude draws the finished page as a
@@ -46,6 +48,13 @@ account's data settings.
 - No signatures.
 - It proves that values show, not that they are correct.
 - It does not give legal, tax, or benefits advice.
+
+## Who made this
+
+Compass Outlaw designs and builds the systems small nonprofits and
+social-impact organizations run on: grant, intake and consent forms filled
+once and proven, case notes carried into funder reports, and a kept trail.
+[See how we work with nonprofits](https://compass-outlaw.org/nonprofit-data/?utm_source=claude_directory&utm_medium=referral&utm_campaign=pdf_form_proof&utm_content=readme_who).
 
 ## Support and license
 
