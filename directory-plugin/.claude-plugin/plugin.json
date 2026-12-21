@@ -1,12 +1,12 @@
 {
   "name": "pdf-form-proof",
   "displayName": "PDF Form Proof",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "description": "Fill a fillable PDF form by exact field name, then prove every value shows on the rendered page. Skill only: no server, no bundled scripts.",
   "icon": "./icon.png",
   "author": {
     "name": "Compass Outlaw",
-    "url": "https://compass-outlaw.org/nonprofit-data/?utm_source=claude_directory&utm_medium=referral&utm_campaign=pdf_form_proof&utm_content=plugin_author"
+    "url": "https://compass-outlaw.org"
   },
   "homepage": "https://compass-outlaw.org/nonprofit-data/?utm_source=claude_directory&utm_medium=referral&utm_campaign=pdf_form_proof&utm_content=plugin_homepage",
   "repository": "https://github.com/EssenceAlignment/pdf-form-proof",

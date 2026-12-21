@@ -6,9 +6,18 @@ import json, pathlib, struct, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent / "directory-plugin"
 
+# The directory refuses a new version whose name, displayName or author differ
+# from the live listing ("A name or listing text that can't be accepted
+# automatically", 2026-12-21). Change these only together with the listing.
+LOCKED = {"name": "pdf-form-proof", "displayName": "PDF Form Proof",
+          "author": {"name": "Compass Outlaw", "url": "https://compass-outlaw.org"}}
+
 def check():
     errs = []
     man = json.loads((ROOT / ".claude-plugin" / "plugin.json").read_text())
+    for k, v in LOCKED.items():
+        if man.get(k) != v:
+            errs.append(f"{k} differs from the live listing (directory refuses it): {man.get(k)!r}")
     icon = man.get("icon")
     if not icon:
         errs.append("plugin.json has no icon field; the directory shows a blank page icon")
