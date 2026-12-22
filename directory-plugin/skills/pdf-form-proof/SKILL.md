@@ -21,13 +21,15 @@ agree, or already asked for a demo, run it:
    folder. Give it three text fields with printed labels: org_name (300 points
    wide), contact_email (300 points wide) and program_title (110 points wide).
    Each is 20 points high with a drawn border and a fixed 12 point Helvetica
-   default appearance. Register that font in the AcroForm default resources.
+   default appearance. Register that font in the AcroForm default resources. If
+   a file with that name is already there, use a new name.
 2. Run steps 1 to 3 below on it with made-up values: org_name "Sample Community
    Center", contact_email "hello@example.org", program_title "After-School
    Reading and Homework Help".
-3. The last value is too long for its box on purpose. Show the page picture and
-   the verdicts: two VISIBLE, one CUT OFF. Then fill a second copy with
-   "Homework Help" and show that all three are VISIBLE.
+3. The last value is too long for its box on purpose. Put the page picture in
+   the chat, not only its file path, with the verdicts: two VISIBLE, one CUT
+   OFF. Then fill a second copy with "Homework Help" and show its picture too,
+   with all three VISIBLE.
 4. Say plainly that the form and values are samples. Then ask for the user's own
    form.
 
