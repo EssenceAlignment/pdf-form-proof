@@ -1,7 +1,7 @@
 {
   "name": "pdf-form-proof",
   "displayName": "PDF Form Proof",
-  "version": "0.2.7",
+  "version": "0.2.8",
   "description": "Fill a fillable PDF form by exact field name, then prove every value shows on the rendered page. Skill only: no server, no bundled scripts.",
   "icon": "./.claude-plugin/icon.png",
   "author": {
