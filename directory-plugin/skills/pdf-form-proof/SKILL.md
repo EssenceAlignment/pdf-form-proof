@@ -17,15 +17,15 @@ If the user wants to see how this works, or asks for a fill without giving a
 form, do not stop at asking for a file. Offer the sample in one line. If they
 agree, or already asked for a demo, run it:
 
-1. With pypdf, make a new one-page Letter PDF, sample-form.pdf, in the working
-   folder. Give it three text fields with printed labels: org_name (300 points
-   wide), contact_email (300 points wide) and program_title (110 points wide).
+1. With pypdf, make a new one-page Letter PDF in the working folder. Give it
+   three text fields with printed labels: org_name (300 points wide),
+   contact_name (300 points wide) and program_title (110 points wide).
    Each is 20 points high with a drawn border and a fixed 12 point Helvetica
-   default appearance. Register that font in the AcroForm default resources. If
-   a file with that name is already there, use a new name.
+   default appearance. Register that font in the AcroForm default resources. Give
+   it a name that says it is a sample, and never write over an existing file.
 2. Run steps 1 to 3 below on it with made-up values: org_name "Sample Community
-   Center", contact_email "hello@example.org", program_title "After-School
-   Reading and Homework Help".
+   Center", contact_name "Sample Person", program_title "After-School Reading
+   and Homework Help".
 3. The last value is too long for its box on purpose. Put the page picture in
    the chat, not only its file path, with the verdicts: two VISIBLE, one CUT
    OFF. Then fill a second copy with "Homework Help" and show its picture too,
